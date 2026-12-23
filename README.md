@@ -12,4 +12,5 @@ Technologies : Java 17, Spring Boot, Maven, PostgreSQL, Docker.
 
 ## Modules
 
-Modules : A COMPLETER
+- Employes (Developpeur 2)
+- Projets (Developpeur 3)
